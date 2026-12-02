@@ -10,11 +10,11 @@ The goal is twofold:
 
 ## Preview
 
-![R-Type title screen](docs/screenshots/menu.png)
+![A level in progress: the player ship, an enemy and the HUD](docs/screenshots/gameplay.png)
 
-| In game | Profiler overlay (F3) |
+| Title screen | Profiler overlay (F3) |
 | --- | --- |
-| ![A level in progress: the player ship, an enemy and the HUD](docs/screenshots/gameplay.png) | ![The engine profiler showing FPS, frame time, memory and network timings](docs/screenshots/profiler.png) |
+| ![R-Type title screen](docs/screenshots/menu.png) | ![The engine profiler showing FPS, frame time, memory and network timings](docs/screenshots/profiler.png) |
 
 _Screenshots of the graphical client connected to a local server._
 
