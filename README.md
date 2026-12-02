@@ -10,7 +10,7 @@ The goal is twofold:
 
 ## Preview
 
-![A level in progress: the player ship, an enemy and the HUD](docs/screenshots/gameplay.png)
+![Two-player game: both ships firing at a wave of enemies in level 2](docs/screenshots/gameplay.png)
 
 | Title screen | Profiler overlay (F3) |
 | --- | --- |
